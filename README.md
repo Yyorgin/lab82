@@ -1,12 +1,15 @@
-# Team project: console program with a common menu
+###Сборник расчётных программ
 
-A combined program from Lab Work No. 1 of each team member.
+##Описание проекта
 
-## Team
-- Margarita Akhmerova (tech lead), variant 5
-- Fyodor Gladkov (developer), variant 86
-- Matvey Andrushenko (developer), variant 4
+Командный проект на языке C++, объединяющий три лабораторные работы в одну программу с общим меню.
 
-## Build
-g++ main.cpp *.cpp -o app
-./app
+Программа позволяет выполнять математические расчёты с треугольниками и конвертировать валюту.
+
+##Участники проекта
+
+Гладков — вариант 86. Конвертация валют.
+
+Андрющенко — вариант 4. Расчёт площади и периметра треугольника.
+
+Ахмерова — вариант 5. Расчёт площади треугольника по формуле Герона и периметра.
